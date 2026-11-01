@@ -1966,5 +1966,12 @@
     "zone_exit_warning_text": "Retourne dans la zone ! ({0} s)",
     "activity_select_error": "Impossible de rejoindre cette activité",
     "activity_leave_request_error": "Impossible de quitter l'activité pour le moment",
-    "mission_completed_reward": "Mission terminée : +{0} XP, +{1} XP Battle Pass"
+    "mission_completed_reward": "Mission terminée : +{0} XP, +{1} XP Battle Pass",
+    "chat_command_setvoiceintent": "Définir l'usage du micro : speech (réduction de bruit) ou music",
+    "chat_command_muteply": "Couper ou rétablir la voix d'un joueur (id serveur, durée en secondes)",
+    "voice_admin_muted": "Voix de ~y~{0}~s~ coupée pour {1}s",
+    "voice_admin_unmuted": "Voix de ~y~{0}~s~ rétablie",
+    "voice_muted_notice": "~r~Votre chat vocal a été coupé par le staff pour {0} min",
+    "voice_unmuted_notice": "~g~Votre chat vocal a été rétabli",
+    "admin_pa_voice_mute": "Couper le chat vocal"
 }

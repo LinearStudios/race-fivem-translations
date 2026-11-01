@@ -1966,5 +1966,12 @@
     "zone_exit_warning_text": "¡Vuelve a la zona! ({0} s)",
     "activity_select_error": "No se puede unir a esta actividad",
     "activity_leave_request_error": "No se puede salir de la actividad ahora",
-    "mission_completed_reward": "Misión completada: +{0} XP, +{1} XP de Battle Pass"
+    "mission_completed_reward": "Misión completada: +{0} XP, +{1} XP de Battle Pass",
+    "chat_command_setvoiceintent": "Definir el uso del micrófono: speech (reducción de ruido) o music",
+    "chat_command_muteply": "Silenciar o reactivar la voz de un jugador (id de servidor, duración en segundos)",
+    "voice_admin_muted": "Voz de ~y~{0}~s~ silenciada durante {1}s",
+    "voice_admin_unmuted": "Voz de ~y~{0}~s~ reactivada",
+    "voice_muted_notice": "~r~El staff ha silenciado tu chat de voz durante {0} min",
+    "voice_unmuted_notice": "~g~Tu chat de voz ha sido reactivado",
+    "admin_pa_voice_mute": "Silenciar el chat de voz"
 }

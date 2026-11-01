@@ -1966,5 +1966,12 @@
     "zone_exit_warning_text": "Zurück in die Zone! ({0} s)",
     "activity_select_error": "Diese Aktivität kann nicht betreten werden",
     "activity_leave_request_error": "Die Aktivität kann gerade nicht verlassen werden",
-    "mission_completed_reward": "Mission abgeschlossen: +{0} XP, +{1} Battle-Pass-XP"
+    "mission_completed_reward": "Mission abgeschlossen: +{0} XP, +{1} Battle-Pass-XP",
+    "chat_command_setvoiceintent": "Mikrofonmodus festlegen: speech (Rauschunterdrückung) oder music",
+    "chat_command_muteply": "Stimme eines Spielers stumm schalten oder freigeben (Server-ID, Dauer in Sekunden)",
+    "voice_admin_muted": "Stimme von ~y~{0}~s~ für {1}s stummgeschaltet",
+    "voice_admin_unmuted": "Stimme von ~y~{0}~s~ wieder freigegeben",
+    "voice_muted_notice": "~r~Dein Sprachchat wurde vom Staff für {0} Min. stummgeschaltet",
+    "voice_unmuted_notice": "~g~Dein Sprachchat wurde wieder freigegeben",
+    "admin_pa_voice_mute": "Sprachchat stummschalten"
 }

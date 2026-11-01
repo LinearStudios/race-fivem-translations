@@ -1966,5 +1966,12 @@
     "zone_exit_warning_text": "Get back in the zone! ({0} s)",
     "activity_select_error": "Unable to join this activity",
     "activity_leave_request_error": "Unable to leave the activity right now",
-    "mission_completed_reward": "Mission completed: +{0} XP, +{1} Battle Pass XP"
+    "mission_completed_reward": "Mission completed: +{0} XP, +{1} Battle Pass XP",
+    "chat_command_setvoiceintent": "Set your microphone intent: speech (noise suppression) or music",
+    "chat_command_muteply": "Mute or unmute a player's voice (server id, duration in seconds)",
+    "voice_admin_muted": "Voice of ~y~{0}~s~ muted for {1}s",
+    "voice_admin_unmuted": "Voice of ~y~{0}~s~ unmuted",
+    "voice_muted_notice": "~r~Your voice chat has been muted by staff for {0} min",
+    "voice_unmuted_notice": "~g~Your voice chat has been unmuted",
+    "admin_pa_voice_mute": "Mute voice chat"
 }
