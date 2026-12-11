@@ -1963,5 +1963,11 @@
     "voice_admin_unmuted": "Voz de ~y~{0}~s~ reactivada",
     "voice_muted_notice": "~r~El staff ha silenciado tu chat de voz durante {0} min",
     "voice_unmuted_notice": "~g~Tu chat de voz ha sido reactivado",
-    "admin_pa_voice_mute": "Silenciar el chat de voz"
+    "admin_pa_voice_mute": "Silenciar el chat de voz",
+    "nametag_level_prefix": "NIV",
+    "nametag_tier_elite": "ÉLITE",
+    "nametag_tier_platinum": "PLATINO",
+    "nametag_tier_gold": "ORO",
+    "nametag_tier_silver": "PLATA",
+    "nametag_tier_bronze": "BRONCE"
 }

@@ -1963,5 +1963,11 @@
     "voice_admin_unmuted": "Stimme von ~y~{0}~s~ wieder freigegeben",
     "voice_muted_notice": "~r~Dein Sprachchat wurde vom Staff für {0} Min. stummgeschaltet",
     "voice_unmuted_notice": "~g~Dein Sprachchat wurde wieder freigegeben",
-    "admin_pa_voice_mute": "Sprachchat stummschalten"
+    "admin_pa_voice_mute": "Sprachchat stummschalten",
+    "nametag_level_prefix": "LVL",
+    "nametag_tier_elite": "ELITE",
+    "nametag_tier_platinum": "PLATIN",
+    "nametag_tier_gold": "GOLD",
+    "nametag_tier_silver": "SILBER",
+    "nametag_tier_bronze": "BRONZE"
 }

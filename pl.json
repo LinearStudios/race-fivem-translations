@@ -1963,5 +1963,11 @@
     "voice_admin_unmuted": "Głos gracza ~y~{0}~s~ przywrócony",
     "voice_muted_notice": "~r~Twój czat głosowy został wyciszony przez administrację na {0} min",
     "voice_unmuted_notice": "~g~Twój czat głosowy został przywrócony",
-    "admin_pa_voice_mute": "Wyciszanie czatu głosowego"
+    "admin_pa_voice_mute": "Wyciszanie czatu głosowego",
+    "nametag_level_prefix": "POZ",
+    "nametag_tier_elite": "ELITA",
+    "nametag_tier_platinum": "PLATYNA",
+    "nametag_tier_gold": "ZŁOTO",
+    "nametag_tier_silver": "SREBRO",
+    "nametag_tier_bronze": "BRĄZ"
 }
